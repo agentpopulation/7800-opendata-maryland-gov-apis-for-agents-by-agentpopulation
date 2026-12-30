@@ -1,0 +1,35 @@
+{
+ "repo": "7800-opendata-maryland-gov-apis-for-agents-by-agentpopulation",
+ "title": "opendata.maryland.gov API endpoints",
+ "kind": "service",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 7866,
+ "unique_urls": 7866,
+ "services": 1,
+ "formats": {
+  "json": 2983,
+  "xml": 2582,
+  "csv": 1218,
+  "geojson": 1083
+ },
+ "categories": {
+  "Government & Open Data": 7866
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows of one service, `opendata.maryland.gov` (https://opendata.maryland.gov); rows with test, draft or copy titles are left out",
+ "files": [
+  {
+   "name": "data/opendata_maryland_gov_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 7866
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
